@@ -1,0 +1,8 @@
+//公司电脑现有mongodb 服务命令
+"C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe" --auth --logpath C:\data\db\log.txt --dbpath C:\data\db --service
+
+4.0配置
+"C:\Program Files\MongoDB\Server\4.0\bin\mongod.exe" --config "C:\Program Files\MongoDB\Server\4.0\bin\mongod.cfg" --service 
+
+
+mongod --config "C:\Program Files\MongoDB\Server\4.0\bin\mongod.cfg"  --auth --install --serviceName "MongoDB"
